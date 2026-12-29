@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Dashboard</title>
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- TEACHERS BOX -->
+    <div class="box teacher-box">
+
+        <div class="heading">
+            <h2>Teachers</h2>
+            <span>•••</span>
+        </div>
+
+        <div class="teacher-circle">
+            <div class="circle-center">
+                <div>👨‍🏫</div>
+                <div>👩‍🏫</div>
+            </div>
+        </div>
+
+        <div class="teacher-details">
+
+            <div class="detail">
+                <span class="dot blue"></span>
+                <h3>19</h3>
+                <p>Sir</p>
+            </div>
+
+            <div class="detail">
+                <span class="dot yellow"></span>
+                <h3>12</h3>
+                <p>Madam</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ATTENDANCE BOX -->
+    <div class="box attendance-box">
+
+        <div class="heading">
+            <h2>Teacher Attendance</h2>
+
+            <div class="filters">
+
+                <select>
+                    <option>Weekly</option>
+                    <option>Monthly</option>
+                </select>
+
+                <select>
+                    <option>All Departments</option>
+                    <option>IT</option>
+                    <option>Civil</option>
+                    <option>Veterinary</option>
+                    <option>Plant Science</option>
+                </select>
+
+            </div>
+        </div>
+
+
+        <!-- LEGEND -->
+        <div class="legend">
+            <p><span class="dot yellow"></span> Total Present</p>
+            <p><span class="dot blue"></span> Total Absent</p>
+        </div>
+
+
+        <!-- ATTENDANCE CHART -->
+        <div class="chart">
+
+            <div class="y-axis">
+                <span>100</span>
+                <span>75</span>
+                <span>50</span>
+                <span>25</span>
+                <span>0</span>
+            </div>
+
+            <div class="chart-area">
+
+                <div class="grid-lines">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <div class="bars">
+
+                    <div class="bar-group">
+                        <div class="bar yellow-bar" style="height:65%"></div>
+                        <div class="bar blue-bar" style="height:60%"></div>
+                        <p>Mon</p>
+                    </div>
+
+                    <div class="bar-group">
+                        <div class="bar yellow-bar" style="height:80%"></div>
+                        <div class="bar blue-bar" style="height:65%"></div>
+                        <p>Tue</p>
+                    </div>
+
+                    <div class="bar-group">
+                        <div class="bar yellow-bar" style="height:95%"></div>
+                        <div class="bar blue-bar" style="height:75%"></div>
+                        <p>Wed</p>
+                    </div>
+
+                    <div class="bar-group">
+                        <div class="bar yellow-bar" style="height:75%"></div>
+                        <div class="bar blue-bar" style="height:85%"></div>
+                        <p>Thu</p>
+                    </div>
+
+                    <div class="bar-group">
+                        <div class="bar yellow-bar" style="height:75%"></div>
+                        <div class="bar blue-bar" style="height:65%"></div>
+                        <p>Fri</p>
+                    </div>
+
+                </div>
+
+                <div class="chart-tooltip">
+                    <h3>95%</h3>
+                    <p>Present</p>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
